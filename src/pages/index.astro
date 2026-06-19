@@ -1,0 +1,11 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import TypeSpecimen from "@sections/TypeSpecimen.astro";
+import ProgressiveImage from "@ui/ProgressiveImage.astro";
+import testLarge from "@assets/images/test-large.jpg";
+---
+
+<BaseLayout seo={{ title: "Home", titleAbsolute: true }}>
+  <ProgressiveImage src={testLarge} alt="Large progressive-loading test image" class="max-h-[70vh] mx-auto" />
+  <TypeSpecimen />
+</BaseLayout>
